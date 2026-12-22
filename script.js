@@ -367,8 +367,9 @@ class ProjectsViewModel(
   onOpenProfile: () -> Unit,
 ) {
   <span class="keyword">val</span> highlights = listOf(
-    <span class="value">"Current - adesso Turkey (Mobile Software Architect)"</span>,
-    <span class="value">"Past - internship to senior Android ownership over 8+ years"</span>,
+    <span class="value">"Jan 2026 - Present: Software Architect (Mobile) - EnBW (global, E-Mobility): architecture, migrations, Android Auto, payments. Also designing AI products and advising teams on applying AI"</span>,
+    <span class="value">"Feb 2022 - Jan 2026: Senior Mobile Dev - Energy, Fintech, Education, Insurance (EnBW, Papara, Cornelsen, Allianz)"</span>,
+    <span class="value">"Jan 2020 - Feb 2022: Mobile Dev - Insurance, Energy (Allianz, BKW)"</span>,
   )
 
   Column(
@@ -408,8 +409,8 @@ dependencies {
 @Composable
 <span class="keyword">fun</span> ProfileScreen(onOpenContact: () -> Unit) {
   Text(<span class="value">"Alican Korkmaz"</span>)
-  Text(<span class="value">"Mobile Software Architect @ adesso Turkey"</span>)
-  Text(<span class="value">"8+ years Android • 2K followers • 500+ connections"</span>)
+  Text(<span class="value">"Software Architect (Mobile) @ adesso Turkey"</span>)
+  Text(<span class="value">"9+ years experience • 2K followers • 500+ connections"</span>)
   Text(<span class="value">"Passionate clean coder. Lifelong learner."</span>)
   Button(onClick = onOpenContact) {
     Text(<span class="value">"Contact"</span>)
@@ -921,7 +922,7 @@ function handleCommand(rawInput) {
       break;
     }
     case 'whoami':
-      appendOutput('Mobile Software Architect at adesso Turkey focused on Kotlin, Compose, and feature-based architecture.');
+      appendOutput('Software Architect (Mobile) at adesso Turkey focused on Kotlin, Compose, and feature-based architecture.');
       break;
     case 'social':
       appendOutput('LinkedIn: https://www.linkedin.com/in/alicankorkmaz/');
