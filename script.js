@@ -367,7 +367,7 @@ class ProjectsViewModel(
   onOpenProfile: () -> Unit,
 ) {
   <span class="keyword">val</span> highlights = listOf(
-    <span class="value">"Jan 2026 - Present: Software Architect (Mobile) - EnBW (global, E-Mobility): architecture, migrations, Android Auto, payments. Also building internal AI products and giving AI consultancy to a global firm"</span>,
+    <span class="value">"Jan 2026 - Present: Software Architect (Mobile) - EnBW (global, E-Mobility): architecture, migrations, Android Auto, payments. Also designing AI products and advising teams on applying AI"</span>,
     <span class="value">"Feb 2022 - Jan 2026: Senior Mobile Dev - Energy, Fintech, Education, Insurance (EnBW, Papara, Cornelsen, Allianz)"</span>,
     <span class="value">"Jan 2020 - Feb 2022: Mobile Dev - Insurance, Energy (Allianz, BKW)"</span>,
   )
